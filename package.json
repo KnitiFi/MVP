@@ -1,12 +1,12 @@
 {
   "name": "crypto-app",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
+  "version": "0.0.1",
   "scripts": {
     "dev": "vite",
+    "prepare": "node posteslint",
     "build": "vite build",
     "lint": "eslint .",
+    "posteslint": "node posteslint.js",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -30,6 +30,7 @@
     "react-modal": "^3.16.3",
     "react-redux": "^9.2.0",
     "react-router-dom": "^7.9.1",
+    "require": "^2.4.20",
     "tailwindcss": "^4.1.13",
     "three": "^0.180.0"
   },
